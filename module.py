@@ -164,3 +164,20 @@ date_string = "08-02-2026"
 date_obj = dt.datetime.strptime(date_string, "%d-%m-%Y")
 
 print(date_obj)
+
+
+def calc(a, b, op="add"):
+    if op == "add":
+        return a + b
+    elif op == "sub":
+        return a - b
+    elif op == "multiply":
+        return a * b
+    elif op == "divide":
+        return a / b
+    elif op == "floor division":
+        return a // b
+    elif op == "power":
+            return a ** b
+    elif op == "modulo":
+        return a % b
