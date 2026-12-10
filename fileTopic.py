@@ -52,3 +52,84 @@ with open("test2.txt", "r") as f:
     data = f.read(5)
     print(f.tell())
     print(data)
+
+# import os
+
+# if os.path.exists("student.txt"):
+#     print("File Exists")
+# else:
+#     print("File Not Found")
+
+# os.remove("C:\\Ansh WorkSpace\\Royal Batch\\test.txt")
+
+# os.rename("student.txt", "new.txt")
+
+# try:
+#     f = open("new.txt", "r")
+#     print(f.read())
+
+# except FileNotFoundError:
+#     print("File Not Found")
+
+# f = open("image1.jpeg", "rb")
+# data = f.read()
+# print(data)
+
+# # f2 = open("cartoon.png", "wb")
+# f2 = open("cartoon.pdf", "wb")
+# f2.write(data)
+# f.close()
+
+
+# f = open("audio2.mp3", "rb")
+# data = f.read()
+# print(data)
+# f.close()
+
+# f2 = open("xyz.mp3", "wb")
+# f2.write(data)
+# f2.close()
+
+
+# f = open("form.mp4", "rb")
+# data = f.read()
+# print(data)
+# f.close()
+
+# f2 = open("song.mp4", "wb")
+# f2.write(data)
+# f2.close()
+
+# f = open("person.csv", "r")
+# data = f.read()
+# print(data)
+# f.close()
+
+# from PIL import Image
+
+# # pip install PIL
+# img = Image.open("image1.jpeg")
+# img.show()
+
+
+vowel = "aeiouAEIOU"
+count = 0
+with open("example1.txt", "r") as f, open("Demo.txt", "w") as f2:
+    for i in f:
+        print("i :", i)
+        for j in i:
+            print("j :", j)
+            if j not in vowel:
+                count += 1
+print(count)
+
+
+with open("example1.txt", "r") as f:
+    text = f.read()
+    lines = text.splitlines()
+    words = text.split()
+    print(lines)
+    print(words)
+    print("lines:", len(lines))
+    print("words", len(words))
+    print("chars", len(text))
